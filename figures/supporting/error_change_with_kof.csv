@@ -1,0 +1,5 @@
+,h = 1,h = 1,h = 3,h = 3,h = 6,h = 6
+,train + validation (in sample),test without COVID months,train + validation (in sample),test without COVID months,train + validation (in sample),test without COVID months
+linear,-1.1943,-0.6257,-3.063,-2.0524,-4.7978,-6.4603
+random forest,-0.9828,-0.2801,-12.5713,7.1565,7.2556,24.886
+LSTM,-0.3773,3.1314,-3.541,0.3134,0.7626,-24.1267

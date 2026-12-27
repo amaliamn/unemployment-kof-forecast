@@ -1,0 +1,33 @@
+sample,characteristic,outcome,spearman,p_value
+test,cross_border_share,% gain linear,0.143,0.487
+test,cross_border_share,% gain random forest,0.063,0.761
+test,cross_border_share,% gain LSTM,0.007,0.972
+test,cross_border_share,% LSTM vs linear,-0.277,0.17
+test,manufacturing_share,% gain linear,-0.168,0.412
+test,manufacturing_share,% gain random forest,0.019,0.925
+test,manufacturing_share,% gain LSTM,0.016,0.938
+test,manufacturing_share,% LSTM vs linear,0.231,0.255
+test,seasonality,% gain linear,-0.15,0.464
+test,seasonality,% gain random forest,-0.277,0.17
+test,seasonality,% gain LSTM,-0.718,0.0
+test,seasonality,% LSTM vs linear,0.345,0.084
+test,size,% gain linear,0.474,0.014
+test,size,% gain random forest,0.173,0.399
+test,size,% gain LSTM,-0.075,0.716
+test,size,% LSTM vs linear,0.038,0.854
+test without COVID months,cross_border_share,% gain linear,0.173,0.397
+test without COVID months,cross_border_share,% gain random forest,0.293,0.146
+test without COVID months,cross_border_share,% gain LSTM,0.314,0.118
+test without COVID months,cross_border_share,% LSTM vs linear,-0.016,0.938
+test without COVID months,manufacturing_share,% gain linear,-0.063,0.759
+test without COVID months,manufacturing_share,% gain random forest,0.276,0.172
+test without COVID months,manufacturing_share,% gain LSTM,-0.411,0.037
+test without COVID months,manufacturing_share,% LSTM vs linear,0.384,0.053
+test without COVID months,seasonality,% gain linear,-0.413,0.036
+test without COVID months,seasonality,% gain random forest,-0.211,0.301
+test without COVID months,seasonality,% gain LSTM,-0.309,0.125
+test without COVID months,seasonality,% LSTM vs linear,0.038,0.854
+test without COVID months,size,% gain linear,0.015,0.943
+test without COVID months,size,% gain random forest,-0.054,0.792
+test without COVID months,size,% gain LSTM,0.16,0.436
+test without COVID months,size,% LSTM vs linear,0.075,0.716

@@ -1,0 +1,4 @@
+version,units,valid_mse,best_epoch
+without KOF,16,0.008236866444349289,121
+without KOF,32,0.008821357972919941,59
+without KOF,64,0.009008090011775494,41

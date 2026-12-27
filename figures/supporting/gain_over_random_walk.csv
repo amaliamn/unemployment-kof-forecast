@@ -1,0 +1,10 @@
+,h = 1,h = 1,h = 3,h = 3,h = 6,h = 6
+,test,test without COVID months,test,test without COVID months,test,test without COVID months
+linear | without KOF,26.6217,41.7243,9.0479,47.9712,-12.8566,31.5273
+linear | with KOF,26.0564,42.0889,13.3492,49.0391,-7.3541,35.9508
+linear (canton x month) | without KOF,27.6661,40.6479,8.4636,45.232,-14.039,27.5346
+linear (canton x month) | with KOF,27.3009,40.9441,12.4928,46.3512,-8.7046,31.9823
+random forest | without KOF,25.7018,45.7726,16.985,50.4746,11.3202,41.9727
+random forest | with KOF,25.6987,45.9245,19.2643,46.9304,18.8984,27.532
+LSTM | without KOF,27.6777,38.1327,23.0083,40.9948,4.4084,5.1494
+LSTM | with KOF,22.5827,36.1954,22.6241,40.8099,20.7378,28.0337

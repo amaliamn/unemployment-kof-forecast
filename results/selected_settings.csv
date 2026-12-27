@@ -1,0 +1,7 @@
+h,version,random forest,LSTM
+1,without KOF,"depth no limit, leaf 5","16 units, 121 epochs"
+1,with KOF,"depth no limit, leaf 5","16 units, 80 epochs"
+3,without KOF,"depth 12, leaf 5","16 units, 48 epochs"
+3,with KOF,"depth no limit, leaf 5","16 units, 37 epochs"
+6,without KOF,"depth no limit, leaf 5","16 units, 81 epochs"
+6,with KOF,"depth 12, leaf 5","16 units, 17 epochs"

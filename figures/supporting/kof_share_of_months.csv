@@ -1,0 +1,10 @@
+,,months,% of months KOF lowers the error,"same, without COVID months"
+h = 1,linear,89.0,47.191,49.2537
+h = 1,random forest,89.0,50.5618,55.2239
+h = 1,LSTM,89.0,39.3258,41.791
+h = 3,linear,89.0,55.0562,55.3846
+h = 3,random forest,89.0,49.4382,46.1538
+h = 3,LSTM,89.0,43.8202,41.5385
+h = 6,linear,89.0,62.9213,62.9032
+h = 6,random forest,89.0,35.9551,17.7419
+h = 6,LSTM,89.0,67.4157,64.5161

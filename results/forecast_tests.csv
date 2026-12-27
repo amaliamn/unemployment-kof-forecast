@@ -1,0 +1,43 @@
+h,series,model,sample,test,months,t,p (one-sided)
+1,26 cantons,linear,test,Clark-West,89,1.1823777512145188,0.11852792360064146
+1,26 cantons,linear (canton x month),test,Clark-West,89,1.2798194493280202,0.10030432099497544
+1,26 cantons,random forest,test,Diebold-Mariano,89,-0.0028886424227272723,0.5011523999927336
+1,26 cantons,LSTM,test,Diebold-Mariano,89,-2.5414004711796316,0.9944795311997872
+1,Switzerland,linear,test,Clark-West,89,1.0668315819404122,0.14302394724162615
+1,Switzerland,random forest,test,Diebold-Mariano,89,1.8315422152134155,0.03350982635588706
+1,Switzerland,LSTM,test,Diebold-Mariano,89,0.4303618618481597,0.3334662167617808
+1,26 cantons,linear,test without COVID months,Clark-West,67,2.761234918813733,0.0028791620225526726
+1,26 cantons,linear (canton x month),test without COVID months,Clark-West,67,2.5369070490312278,0.00559183219089876
+1,26 cantons,random forest,test without COVID months,Diebold-Mariano,67,0.16803709395601554,0.4332770486051316
+1,26 cantons,LSTM,test without COVID months,Diebold-Mariano,67,-1.4659129536115354,0.928663998740059
+1,Switzerland,linear,test without COVID months,Clark-West,67,2.7706875285475303,0.002796903942241191
+1,Switzerland,random forest,test without COVID months,Diebold-Mariano,67,0.5386113523967068,0.29507752632818907
+1,Switzerland,LSTM,test without COVID months,Diebold-Mariano,67,-1.4134632708882786,0.9212402232681859
+3,26 cantons,linear,test,Clark-West,89,1.6593590443970212,0.04852173196924081
+3,26 cantons,linear (canton x month),test,Clark-West,89,1.5907499349094094,0.05583293207957818
+3,26 cantons,random forest,test,Diebold-Mariano,89,0.5780837365319792,0.2816037933069574
+3,26 cantons,LSTM,test,Diebold-Mariano,89,-0.16514611136311935,0.5655855101825136
+3,Switzerland,linear,test,Clark-West,89,1.4460576576743098,0.07408051530424431
+3,Switzerland,random forest,test,Diebold-Mariano,89,1.4691432982887924,0.07089696294373637
+3,Switzerland,LSTM,test,Diebold-Mariano,89,0.0726174207166672,0.47105528179629086
+3,26 cantons,linear,test without COVID months,Clark-West,65,2.3265934488649362,0.009993456774158194
+3,26 cantons,linear (canton x month),test without COVID months,Clark-West,65,2.207958483110283,0.013623583702649156
+3,26 cantons,random forest,test without COVID months,Diebold-Mariano,65,-1.0700635522823791,0.8577046482303105
+3,26 cantons,LSTM,test without COVID months,Diebold-Mariano,65,-0.08576766242529278,0.5341744433146902
+3,Switzerland,linear,test without COVID months,Clark-West,65,2.11524788174117,0.017204412967461113
+3,Switzerland,random forest,test without COVID months,Diebold-Mariano,65,-0.1725680200521752,0.5685045044924324
+3,Switzerland,LSTM,test without COVID months,Diebold-Mariano,65,-1.2421811184641467,0.8929151277411167
+6,26 cantons,linear,test,Clark-West,89,1.48171306088851,0.0692083301662727
+6,26 cantons,linear (canton x month),test,Clark-West,89,1.4397261204335579,0.07497245016865006
+6,26 cantons,random forest,test,Diebold-Mariano,89,0.8228098871614891,0.20530805662827833
+6,26 cantons,LSTM,test,Diebold-Mariano,89,3.684918070131321,0.00011438810992447923
+6,Switzerland,linear,test,Clark-West,89,1.1583480147414846,0.12336102225999113
+6,Switzerland,random forest,test,Diebold-Mariano,89,1.30770861639889,0.09548607985393609
+6,Switzerland,LSTM,test,Diebold-Mariano,89,1.6792450184642513,0.046552150772051326
+6,26 cantons,linear,test without COVID months,Clark-West,62,3.691139991340823,0.00011162560806066146
+6,26 cantons,linear (canton x month),test without COVID months,Clark-West,62,3.6299540897020313,0.00014173581732424
+6,26 cantons,random forest,test without COVID months,Diebold-Mariano,62,-3.1945051185793876,0.9992996459936833
+6,26 cantons,LSTM,test without COVID months,Diebold-Mariano,62,3.299796743708611,0.000483774382803559
+6,Switzerland,linear,test without COVID months,Clark-West,62,3.449055527866826,0.0002812755038097414
+6,Switzerland,random forest,test without COVID months,Diebold-Mariano,62,-3.2447164347598876,0.9994121618263025
+6,Switzerland,LSTM,test without COVID months,Diebold-Mariano,62,1.6088174137774889,0.05382813600479808

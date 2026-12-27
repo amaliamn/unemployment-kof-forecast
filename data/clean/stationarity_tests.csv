@@ -1,0 +1,56 @@
+series,kind,ADF p,KPSS p,stationary by both tests
+KOF Barometer,level,0.0,0.1,True
+AG,rate,0.01,0.1,True
+AG,monthly change,0.0,0.1,True
+AI,rate,0.0,0.1,True
+AI,monthly change,0.0,0.1,True
+AR,rate,0.0,0.1,True
+AR,monthly change,0.0,0.1,True
+BE,rate,0.041,0.1,True
+BE,monthly change,0.0,0.1,True
+BL,rate,0.015,0.1,True
+BL,monthly change,0.0,0.1,True
+BS,rate,0.017,0.1,True
+BS,monthly change,0.0,0.1,True
+CH,rate,0.054,0.1,False
+CH,monthly change,0.0,0.1,True
+FR,rate,0.007,0.036,False
+FR,monthly change,0.009,0.1,True
+GE,rate,0.001,0.1,True
+GE,monthly change,0.022,0.098,True
+GL,rate,0.0,0.1,True
+GL,monthly change,0.0,0.1,True
+GR,rate,0.0,0.1,True
+GR,monthly change,0.008,0.1,True
+JU,rate,0.008,0.1,True
+JU,monthly change,0.0,0.1,True
+LU,rate,0.054,0.05,False
+LU,monthly change,0.0,0.1,True
+NE,rate,0.076,0.1,False
+NE,monthly change,0.0,0.1,True
+NW,rate,0.002,0.02,False
+NW,monthly change,0.0,0.1,True
+OW,rate,0.001,0.082,True
+OW,monthly change,0.005,0.1,True
+SG,rate,0.008,0.1,True
+SG,monthly change,0.0,0.1,True
+SH,rate,0.013,0.1,True
+SH,monthly change,0.001,0.1,True
+SO,rate,0.023,0.1,True
+SO,monthly change,0.0,0.1,True
+SZ,rate,0.004,0.1,True
+SZ,monthly change,0.002,0.1,True
+TG,rate,0.006,0.1,True
+TG,monthly change,0.0,0.1,True
+TI,rate,0.114,0.011,False
+TI,monthly change,0.017,0.1,True
+UR,rate,0.006,0.1,True
+UR,monthly change,0.003,0.1,True
+VD,rate,0.036,0.1,True
+VD,monthly change,0.001,0.1,True
+VS,rate,0.015,0.03,False
+VS,monthly change,0.06,0.1,False
+ZG,rate,0.003,0.1,True
+ZG,monthly change,0.001,0.1,True
+ZH,rate,0.006,0.1,True
+ZH,monthly change,0.0,0.1,True

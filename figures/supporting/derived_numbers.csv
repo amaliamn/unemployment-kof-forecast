@@ -1,0 +1,7 @@
+h,version,"% forest below linear with KOF, no COVID","share of gap closed by canton x month, no COVID","% LSTM below linear, test","% LSTM below linear, no COVID",validation months after the base-switch rule
+1,without KOF,6.3611,-0.2659,1.4391,-6.163,23
+1,with KOF,6.6233,-0.2985,-4.6977,-10.1768,23
+3,without KOF,2.817,-1.0942,15.3492,-13.4087,21
+3,with KOF,-4.1379,1.2746,10.7037,-16.148,21
+6,without KOF,9.4019,-0.3822,15.2981,-38.5232,18
+6,with KOF,-13.1443,0.4714,26.1675,-12.361,18

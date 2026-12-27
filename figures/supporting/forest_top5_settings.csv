@@ -1,0 +1,31 @@
+h,version,rank,max depth,min leaf,validation RMSE
+1,without KOF,1,no limit,5,0.0913
+1,without KOF,2,12,5,0.0919
+1,without KOF,3,6,5,0.0979
+1,without KOF,4,no limit,20,0.1008
+1,without KOF,5,12,20,0.1012
+1,with KOF,1,no limit,5,0.0914
+1,with KOF,2,12,5,0.0915
+1,with KOF,3,6,5,0.097
+1,with KOF,4,12,20,0.1012
+1,with KOF,5,no limit,20,0.1013
+3,without KOF,1,12,5,0.1838
+3,without KOF,2,no limit,5,0.1846
+3,without KOF,3,12,20,0.1977
+3,without KOF,4,no limit,20,0.1987
+3,without KOF,5,6,5,0.1998
+3,with KOF,1,no limit,5,0.193
+3,with KOF,2,12,5,0.1937
+3,with KOF,3,no limit,20,0.208
+3,with KOF,4,12,20,0.2086
+3,with KOF,5,6,5,0.2121
+6,without KOF,1,no limit,5,0.2848
+6,without KOF,2,12,5,0.291
+6,without KOF,3,6,5,0.2991
+6,without KOF,4,12,20,0.3047
+6,without KOF,5,no limit,20,0.3064
+6,with KOF,1,12,5,0.3296
+6,with KOF,2,no limit,5,0.3339
+6,with KOF,3,no limit,20,0.3449
+6,with KOF,4,12,20,0.346
+6,with KOF,5,6,5,0.3529
